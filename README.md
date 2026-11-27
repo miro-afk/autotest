@@ -50,9 +50,9 @@ python test.py
 
 ### Триггеры:
 
-push в ветки main / master
+`push` в ветки `main` / `master`
 
-pull_request в ветки main / master
+`pull_request` в ветки `main` / `master`
 
 ### Workflow выполняет:
 
@@ -62,4 +62,4 @@ Checkout кода
 
 Установку зависимостей
 
-Запуск pytest
+Запуск `pytest`
